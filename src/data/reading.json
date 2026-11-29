@@ -262,5 +262,29 @@
     "date": "2026-11-25",
     "topic": "web",
     "take": "@mixin --name defines a reusable block of declarations, including nested rules, and @apply drops it in. still experimental behind a chromium flag, and the author works on the chromium implementation. the part worth reading is the parameters section, where mixins start to look like real abstraction."
+  },
+  {
+    "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+    "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+    "source": "yogthos.net",
+    "date": "2026-11-28",
+    "topic": "devtools",
+    "take": "jolt, a clojure runtime, gets regions: a numeric subset of clojure compiled to c, with carp-style ownership checking so every array is freed exactly once. the case against plain ffi is measured: c ran 6.3x faster than hinted jolt, but marshalling cost hundreds of ns per call, while a region works on the array's own memory for a few ns. a tidy answer to \"why not just call c\"."
+  },
+  {
+    "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+    "url": "https://yawn.net/blog/mte-for-mastodon/",
+    "source": "yawn.net",
+    "date": "2026-11-28",
+    "topic": "backend",
+    "take": "a proof of concept hardening a self-hosted mastodon stack with arm memory tagging on a radxa orion o6. the useful parts are the costs and the limits: tagging enabled in firmware leaves about 28 gib of the board's 64 gb usable, and mte covers memory bugs, not control flow, so cfi still matters. long and thorough."
+  },
+  {
+    "title": "Odin's #soa Compared With ISPC",
+    "url": "https://odin-lang.org/news/soa-and-ispc/",
+    "source": "odin-lang.org",
+    "date": "2026-11-28",
+    "topic": "devtools",
+    "take": "in odin, #soa is a data layout rather than a programming model: keep the struct, get the columns, and let llvm vectorise a plain loop, where ispc has you mark values uniform or varying. the post's own timings on a ryzen 9 7950x show wider vectors buy little once the loop is memory-bound. explicit versus implicit, with numbers."
   }
 ]
