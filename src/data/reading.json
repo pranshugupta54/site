@@ -286,5 +286,29 @@
     "date": "2026-11-28",
     "topic": "devtools",
     "take": "in odin, #soa is a data layout rather than a programming model: keep the struct, get the columns, and let llvm vectorise a plain loop, where ispc has you mark values uniform or varying. the post's own timings on a ryzen 9 7950x show wider vectors buy little once the loop is memory-bound. explicit versus implicit, with numbers."
+  },
+  {
+    "title": "Killed any mutants lately?",
+    "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+    "source": "entropicthoughts.com",
+    "date": "2026-12-01",
+    "topic": "devtools",
+    "take": "branch coverage measures what ran, mutation coverage measures what the tests would catch: inject small bugs, rerun the suite, and every survivor is a gap. the worked example is a ward cunningham awk script copied with 100% branch coverage and still wrong numbers. the author says every real codebase tried scored under about 40%, and that good tooling is rare."
+  },
+  {
+    "title": "A Better UTF-8 Automaton",
+    "url": "https://orlp.net/blog/utf8-dfa/",
+    "source": "orlp.net",
+    "date": "2026-11-29",
+    "topic": "devtools",
+    "take": "a shift-dfa utf-8 validator in about 30 lines of scalar c, which the post benchmarks at 9x faster than hoehrmann's minimal validator on an m5 laptop. a sat solver packs the transitions into 32-bit constants, errors can be recovered from directly, and a sync state lets two chunks validate in parallel. small, exact and a bit showy."
+  },
+  {
+    "title": "The Big List of Slop",
+    "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+    "source": "ohadravid.github.io",
+    "date": "2026-11-30",
+    "topic": "agents",
+    "take": "a catalogue of the patterns that show up in machine-written code, each rated for how sloppy and how harmful: the macgyver class, validate-don't-parse, load-bearing facades, paranoia-driven tests. most come with a treatment, and the post says no llm wrote it. the harm rating is the useful part, since it separates the nitpicks from the time bombs."
   }
 ]
