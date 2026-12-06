@@ -310,5 +310,29 @@
     "date": "2026-11-30",
     "topic": "agents",
     "take": "a catalogue of the patterns that show up in machine-written code, each rated for how sloppy and how harmful: the macgyver class, validate-don't-parse, load-bearing facades, paranoia-driven tests. most come with a treatment, and the post says no llm wrote it. the harm rating is the useful part, since it separates the nitpicks from the time bombs."
+  },
+  {
+    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+    "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+    "source": "modulovalue.com",
+    "date": "2026-12-05",
+    "topic": "devtools",
+    "take": "one small problem, rewritten ten times in dart: remove the branch, widen the load with swar, move to simd, hoist the constant, stop testing every vector, unroll. the honest bit is that the first move to a vector type made it slower, and hoisting one constant nearly doubled throughput. the post itself says to use simdutf for real utf-8."
+  },
+  {
+    "title": "An OS with no threads - The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "source": "timdbg.com",
+    "date": "2026-12-03",
+    "topic": "backend",
+    "take": "dbgos, an experimental os in rust where everything is an actor with its own mailbox: no writable segments, nothing blocks, one message at a time per actor, and every handler runs to completion. no locks and no preemption between handlers, so cpu-heavy work has to be written as resumable async code. a concurrency model taken seriously enough to see what it costs."
+  },
+  {
+    "title": "Embedded Rust from Scratch",
+    "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+    "source": "rodrigodd.github.io",
+    "date": "2026-12-05",
+    "topic": "devtools",
+    "take": "a rust program for an arm cortex-m0+ board with no third-party crates: the isa, the memory map, and how a binary gets to the first instruction. it does not assume you know microcontrollers or rust, though it will not teach you rust, and the code is in a linked repo. the slow route, and the post itself says you do not have to write it all yourself."
   }
 ]
