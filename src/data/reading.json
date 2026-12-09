@@ -334,5 +334,29 @@
     "date": "2026-12-05",
     "topic": "devtools",
     "take": "a rust program for an arm cortex-m0+ board with no third-party crates: the isa, the memory map, and how a binary gets to the first instruction. it does not assume you know microcontrollers or rust, though it will not teach you rust, and the code is in a linked repo. the slow route, and the post itself says you do not have to write it all yourself."
+  },
+  {
+    "title": "Making rustc faster with TPDE",
+    "url": "https://technop.org/blog/tpde/",
+    "source": "technop.org",
+    "date": "2026-12-08",
+    "topic": "devtools",
+    "take": "a codegen backend for debug builds that is 10-20x faster than llvm, and the first benchmarks showed no real difference. the flamegraph sums work across threads, so it hid that the serial frontend was starving the workers. the fix turned into parallelising ir generation. a good lesson in reading the timeline instead of the totals."
+  },
+  {
+    "title": "From Sequential to Parallel Maximum Subarray Sum",
+    "url": "https://liljedue.dk/blog/maximum-subarray-sum/",
+    "source": "liljedue.dk",
+    "date": "2026-12-07",
+    "topic": "backend",
+    "take": "derives the parallel monoid for maximum subarray sum straight from kadane's loop, instead of pulling it out of a hat. the composition rule turns out to be affine function composition, so associativity falls out of matrix multiplication. the derivation is mechanical; the post says the intuition is less so."
+  },
+  {
+    "title": "Playing Whack-a-Mole with Syslinux",
+    "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+    "source": "sigma-star.at",
+    "date": "2026-12-07",
+    "topic": "devtools",
+    "take": "syslinux --once errors out on a current debian, and the man page and release notes both swear it exists. nothing was removed: two different binaries share the name syslinux, and only the one that needs root implements the flag. a debugging story where the clue was one word in the error message."
   }
 ]
